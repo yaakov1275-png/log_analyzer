@@ -5,3 +5,5 @@ def log_list(path):
         return [log for log in csv.reader(f)]
 
 
+
+
